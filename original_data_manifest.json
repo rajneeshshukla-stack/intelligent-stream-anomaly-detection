@@ -1,0 +1,110 @@
+[
+  {
+    "file": "machine-1-1_train.txt",
+    "url": "https://raw.githubusercontent.com/NetManAIOps/OmniAnomaly/master/ServerMachineDataset/train/machine-1-1.txt",
+    "sha256": "ecebd2933ccdc1126e2abbfb538762dbde16410cebc77257a7b96e1e1fbcf753",
+    "bytes": 9739818
+  },
+  {
+    "file": "machine-1-1_test.txt",
+    "url": "https://raw.githubusercontent.com/NetManAIOps/OmniAnomaly/master/ServerMachineDataset/test/machine-1-1.txt",
+    "sha256": "bdb801d8d52ce6b0c4a20c310edf31b5cee9bc82eb84fb38e7d4a19309b16ddb",
+    "bytes": 9739818
+  },
+  {
+    "file": "machine-1-1_test_label.txt",
+    "url": "https://raw.githubusercontent.com/NetManAIOps/OmniAnomaly/master/ServerMachineDataset/test_label/machine-1-1.txt",
+    "sha256": "cddf33441ae480c6074e173c897d4715eb893f24a7078d3d3e1b79b200c7cd19",
+    "bytes": 56958
+  },
+  {
+    "file": "machine-1-2_train.txt",
+    "url": "https://raw.githubusercontent.com/NetManAIOps/OmniAnomaly/master/ServerMachineDataset/train/machine-1-2.txt",
+    "sha256": "7f6f63ec34ce616c87b4c30d66fd52ad1b21149634ae3ff7bb1827a76d6ef79a",
+    "bytes": 8103348
+  },
+  {
+    "file": "machine-1-2_test.txt",
+    "url": "https://raw.githubusercontent.com/NetManAIOps/OmniAnomaly/master/ServerMachineDataset/test/machine-1-2.txt",
+    "sha256": "f409991af7c049d3f286a8cf89dc2fa99114bea8753f6c3aea4bd24cb03eb015",
+    "bytes": 8103348
+  },
+  {
+    "file": "machine-1-2_test_label.txt",
+    "url": "https://raw.githubusercontent.com/NetManAIOps/OmniAnomaly/master/ServerMachineDataset/test_label/machine-1-2.txt",
+    "sha256": "c2dbb3e4f89c9eb48f30fd1ddae48b80e7ae7ad7ca9abf2ffd71b6557ef2bb20",
+    "bytes": 47388
+  },
+  {
+    "file": "machine-2-1_train.txt",
+    "url": "https://raw.githubusercontent.com/NetManAIOps/OmniAnomaly/master/ServerMachineDataset/train/machine-2-1.txt",
+    "sha256": "d6eb13ff74a537cf33686319fffdd4cdcb394862570a3acd519b4c37af97cd2e",
+    "bytes": 8103006
+  },
+  {
+    "file": "machine-2-1_test.txt",
+    "url": "https://raw.githubusercontent.com/NetManAIOps/OmniAnomaly/master/ServerMachineDataset/test/machine-2-1.txt",
+    "sha256": "2d103661799271be958227907950a1c76803356442d60a4070671cc0abbefb20",
+    "bytes": 8103348
+  },
+  {
+    "file": "machine-2-1_test_label.txt",
+    "url": "https://raw.githubusercontent.com/NetManAIOps/OmniAnomaly/master/ServerMachineDataset/test_label/machine-2-1.txt",
+    "sha256": "416dd20a447f38b8d9394382293ed44f509c1c3f99c4aa2fbff179498626dbdc",
+    "bytes": 47388
+  },
+  {
+    "file": "machine-2-2_train.txt",
+    "url": "https://raw.githubusercontent.com/NetManAIOps/OmniAnomaly/master/ServerMachineDataset/train/machine-2-2.txt",
+    "sha256": "e2e0f52994c8c884f9552c6289e42268d9d988ba7c7abadcc0d8dcd8ba993c30",
+    "bytes": 8105058
+  },
+  {
+    "file": "machine-2-2_test.txt",
+    "url": "https://raw.githubusercontent.com/NetManAIOps/OmniAnomaly/master/ServerMachineDataset/test/machine-2-2.txt",
+    "sha256": "1cb0dd0a4b8738b184c62bb07700e6800e029f7a76a715fe0ee147c603b2f2c8",
+    "bytes": 8105400
+  },
+  {
+    "file": "machine-2-2_test_label.txt",
+    "url": "https://raw.githubusercontent.com/NetManAIOps/OmniAnomaly/master/ServerMachineDataset/test_label/machine-2-2.txt",
+    "sha256": "b09e71b3aafe71d9ee73a4058b30efcf67dc80df98d3b7b7a8ec019ea3b769c4",
+    "bytes": 47400
+  },
+  {
+    "file": "machine-3-1_train.txt",
+    "url": "https://raw.githubusercontent.com/NetManAIOps/OmniAnomaly/master/ServerMachineDataset/train/machine-3-1.txt",
+    "sha256": "c1186ac085809c0590467dd42f4f12180012ebd994c1e615250dbed2a3588111",
+    "bytes": 9815400
+  },
+  {
+    "file": "machine-3-1_test.txt",
+    "url": "https://raw.githubusercontent.com/NetManAIOps/OmniAnomaly/master/ServerMachineDataset/test/machine-3-1.txt",
+    "sha256": "b110b204ba4919250351eba7aa253d73ab54af0cf18e272b9b284de5fa7df88d",
+    "bytes": 9815400
+  },
+  {
+    "file": "machine-3-1_test_label.txt",
+    "url": "https://raw.githubusercontent.com/NetManAIOps/OmniAnomaly/master/ServerMachineDataset/test_label/machine-3-1.txt",
+    "sha256": "549348a9c63ed922e85157885bcb21289a8c9f5af94b50147a21cb7b928220ec",
+    "bytes": 57400
+  },
+  {
+    "file": "machine-3-2_train.txt",
+    "url": "https://raw.githubusercontent.com/NetManAIOps/OmniAnomaly/master/ServerMachineDataset/train/machine-3-2.txt",
+    "sha256": "7cabed178422f7772425c6cabc3c20a1f7dedc3ab2a950f90a9edfcef3b5b3e3",
+    "bytes": 8106084
+  },
+  {
+    "file": "machine-3-2_test.txt",
+    "url": "https://raw.githubusercontent.com/NetManAIOps/OmniAnomaly/master/ServerMachineDataset/test/machine-3-2.txt",
+    "sha256": "5f83ded5fbfb9b682030bdd7dd82eb53a77f9caa3773ddcc7e38db73c25db46e",
+    "bytes": 8106426
+  },
+  {
+    "file": "machine-3-2_test_label.txt",
+    "url": "https://raw.githubusercontent.com/NetManAIOps/OmniAnomaly/master/ServerMachineDataset/test_label/machine-3-2.txt",
+    "sha256": "1bbf4223cc6083f718f1d6022e2a48d48af44b08cdfa80048aa51af34d5111c3",
+    "bytes": 47406
+  }
+]

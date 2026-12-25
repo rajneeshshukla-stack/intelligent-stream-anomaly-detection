@@ -32,3 +32,7 @@ The repository-wide MIT license is included as LICENSE. No separate data-specifi
 ## Statistical scope
 
 There are six machine units, with potentially dependent pairs in three source groups. The primary two-sided sign-flip p = 0.03125 assumes independent symmetric machine signs. Exploratory group sign flips give p = 0.25. Neither timestamp counts nor training seeds are treated as independent sample size. The bootstrap interval has only six resampling units. No superiority, generalization across domains, or real-time-service claim is supported.
+
+## Held-out machines (Table VI)
+
+After installing the requirements, run `python heldout.py`.
