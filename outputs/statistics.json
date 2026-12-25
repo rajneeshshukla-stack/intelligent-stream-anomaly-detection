@@ -1,0 +1,83 @@
+{
+  "primary_difference": -0.08822088015180862,
+  "machine_differences": [
+    -0.04708549034530968,
+    -0.035073039133432016,
+    -0.023212874086349616,
+    -0.014184219913846746,
+    -0.40965303101768996,
+    -0.00011662641422377495
+  ],
+  "p_two_sided": 0.03125,
+  "null_assignments": 64,
+  "bootstrap_95_CI": [
+    -0.21890694623309595,
+    -0.014138743931362894
+  ],
+  "bootstrap_reps": 10000,
+  "bootstrap_seed": 2026,
+  "n_machines": 6,
+  "positive_machines": 0,
+  "median_difference": -0.029142956609890816,
+  "relative_macro_change_percent": -35.13398614776527,
+  "method_macro_AP": {
+    "AE_fusion": 0.17391606679325544,
+    "IF": 0.14273324815255872,
+    "PCA": 0.2028128525296176,
+    "fusion": 0.16287752861050026,
+    "max": 0.2441839753728687,
+    "mean": 0.2510984087623089,
+    "persistence": 0.11122782341012472,
+    "raw_fusion": 0.2441839753728687,
+    "top4": 0.23489226993122683
+  },
+  "metric_recompute_checks": 414,
+  "metric_recompute_errors": 0,
+  "seed_macro_AP": {
+    "11": 0.17948709782284375,
+    "29": 0.14623394937774828,
+    "47": 0.16291153863090874
+  },
+  "saturation": [
+    {
+      "machine": "machine-1-1",
+      "max_score_fraction": 0.02353933176404455,
+      "unique_scores": 3833
+    },
+    {
+      "machine": "machine-1-2",
+      "max_score_fraction": 0.00033786637384914265,
+      "unique_scores": 4476
+    },
+    {
+      "machine": "machine-2-1",
+      "max_score_fraction": 0.0008868992313539995,
+      "unique_scores": 3733
+    },
+    {
+      "machine": "machine-2-2",
+      "max_score_fraction": 0.011315656139165681,
+      "unique_scores": 4156
+    },
+    {
+      "machine": "machine-3-1",
+      "max_score_fraction": 0.26272486403569933,
+      "unique_scores": 3763
+    },
+    {
+      "machine": "machine-3-2",
+      "max_score_fraction": 0.0008443449993667413,
+      "unique_scores": 3207
+    }
+  ],
+  "exploratory_group_sign_p": 0.25,
+  "leave_one_machine_out_difference": [
+    -0.09644795811310843,
+    -0.09885044835548396,
+    -0.10122248136490045,
+    -0.10302821219940102,
+    -0.023934449978632366,
+    -0.10584173089932561
+  ],
+  "seed_macro_AP_sd": 0.016626600310616867
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "file": "machine-1-1_11_top4.npz",
+    "equal": true
+  },
+  {
+    "file": "machine-1-1_0_PCA.npz",
+    "equal": true
+  },
+  {
+    "file": "machine-1-1_11_mean.npz",
+    "equal": true
+  },
+  {
+    "file": "machine-1-1_11_AE_fusion.npz",
+    "equal": true
+  },
+  {
+    "file": "machine-1-1_11_IF.npz",
+    "equal": true
+  },
+  {
+    "file": "machine-1-1_11_raw_fusion.npz",
+    "equal": true
+  },
+  {
+    "file": "machine-1-1_11_fusion.npz",
+    "equal": true
+  },
+  {
+    "file": "machine-1-1_0_persistence.npz",
+    "equal": true
+  },
+  {
+    "file": "machine-1-1_11_max.npz",
+    "equal": true
+  },
+  {
+    "file": "machine-1-1_residuals.npz",
+    "equal": true
+  }
+]
