@@ -36,3 +36,7 @@ There are six machine units, with potentially dependent pairs in three source gr
 ## Held-out machines (Table VI)
 
 After installing the requirements, run `python heldout.py`.
+
+## Table IV, Table V and metric recomputation
+
+Run `python check_tables.py`.
