@@ -1,6 +1,6 @@
 # Intelligent Anomaly Detection in High-Dimensional Data Streams Using Deep Learning
 
-This archive accompanies the Word manuscript. Actual measured results are negative for the primary fusion hypothesis. It contains all 138 score bundles and the 414 threshold records, code, figures, protocol and logs. It does not contain raw telemetry or large intermediate residual matrices. Reference calibration and test score arrays are included in each .npz bundle. Binary alarms are score > numpy.quantile(calibration, q, method='higher').
+This repository accompanies the paper. Actual measured results are negative for the primary fusion hypothesis. It contains all 138 score bundles and the 414 threshold records, code, figures, protocol and logs. It does not contain raw telemetry or large intermediate residual matrices. Reference calibration and test score arrays are included in each .npz bundle. Binary alarms are score > numpy.quantile(calibration, q, method='higher').
 
 ## Reproduce
 
@@ -27,7 +27,7 @@ The original library versions and CPU record are in outputs/environment.json and
 ## Input rights
 
 Data source: https://github.com/NetManAIOps/OmniAnomaly/tree/master/ServerMachineDataset
-The repository-wide MIT license is included as LICENSE. No separate data-specific license was located in inspected material. Raw data are not redistributed here. Cite Su et al., KDD 2019, DOI 10.1145/3292500.3330672. Confirm any additional rights required for your intended use.
+The source data repository uses the MIT license. The LICENSE file here covers this code. No separate data-specific license was located in inspected material. Raw data are not redistributed here. Cite Su et al., KDD 2019, DOI 10.1145/3292500.3330672. Confirm any additional rights required for your intended use.
 
 ## Statistical scope
 
