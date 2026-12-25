@@ -1,0 +1,75 @@
+{
+  "title": "Intelligent Anomaly Detection in High-Dimensional Data Streams Using Deep Learning",
+  "frozen_before_test_evaluation": true,
+  "machines": [
+    "machine-1-3",
+    "machine-1-4",
+    "machine-1-5",
+    "machine-1-6",
+    "machine-1-7",
+    "machine-1-8",
+    "machine-2-3",
+    "machine-2-4",
+    "machine-2-5",
+    "machine-2-6",
+    "machine-2-7",
+    "machine-2-8",
+    "machine-2-9",
+    "machine-3-3",
+    "machine-3-4",
+    "machine-3-5",
+    "machine-3-6",
+    "machine-3-7",
+    "machine-3-8",
+    "machine-3-9",
+    "machine-3-10",
+    "machine-3-11"
+  ],
+  "selection": "the 22 SMD machines not in the original six",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "split": "source train chronological 60% fit 20% calibration A 20% calibration B; source test untouched",
+  "input": "past 1 sample and mean past4 and mean past16",
+  "network": [
+    114,
+    64,
+    16,
+    64,
+    38
+  ],
+  "epochs": 25,
+  "learning_rate": 0.001,
+  "batch_size": 256,
+  "alpha": 0.0001,
+  "early_stopping": false,
+  "scaling": "median and IQR fit-only, floor 0.001; clip standardized inputs and targets to [-20,20]",
+  "residual_scale": "median absolute calibration A error floor0.01",
+  "breadths": [
+    1,
+    4,
+    16,
+    38
+  ],
+  "fusion": "max of -log empirical upper tail probability across top-k mean standardized residuals; reference calibration A",
+  "threshold": "calibration B empirical 99th percentile higher; strict greater",
+  "primary": "machine-macro AP difference fusion minus mean with same deep predictor; average seeds inside machine",
+  "inference": "two-sided exact sign-flip permutation of six machine differences, bootstrap machine CI10000; independence of machines assumed, no population representativeness",
+  "secondary": "AUROC,point F1,precision,recall,FPR,event hit fraction,detected-event first delay; no point adjustment",
+  "ablations": [
+    "mean",
+    "max",
+    "top4",
+    "raw_fusion",
+    "deep_autoencoder"
+  ],
+  "baselines": [
+    "persistence",
+    "PCA16",
+    "IsolationForest100"
+  ],
+  "sensitivity": "threshold quantiles .975,.99,.995; same frozen scores",
+  "limitations": "six related server streams;38 dimensions only;offline trained online-compatible inference;no formal conformal guarantee"
+}
