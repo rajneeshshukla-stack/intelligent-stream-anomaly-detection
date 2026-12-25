@@ -1,0 +1,10 @@
+{
+  "python": "3.12.3 (main, Apr 15 2024, 18:25:56) [Clang 17.0.6 ]",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "sklearn": "1.8.0",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "cpu": "",
+  "protocol_sha256": "90b7cdb485f6357a48b13ea7a4f2f097b87d0dd51458c7aa45245e2a27455246",
+  "gpu_used": false
+}

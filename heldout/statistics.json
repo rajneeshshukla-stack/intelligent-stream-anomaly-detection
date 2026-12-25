@@ -1,0 +1,13 @@
+{
+  "delta_AP": -0.13742596523405323,
+  "ci95": [
+    -0.23024097416521633,
+    -0.07497521808370586
+  ],
+  "fusion_below_mean": 21,
+  "machines": 22,
+  "wilcoxon_p": 9.5367431640625e-07,
+  "gap_closed_by_tie_rule": 0.9018204139714775,
+  "test_share_at_ceiling": 0.05930200142147977,
+  "anomaly_share_at_ceiling": 0.31539427965614497
+}
